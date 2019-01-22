@@ -1,6 +1,6 @@
 # Installation Document
 
-###launch the EC2 instance
+### launch the EC2 instance
 1. Launch instance using Deep Learning AMI  (Ubuntu 16.04.3 LTS)
 2. Choose an Instance Type depends upon requirement
 3. Configure Instance Details, choose Network, and then choose the entry for your default VPC
