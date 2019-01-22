@@ -41,8 +41,12 @@
 1. Access newely created subdomain.
 
 ## Alternate way
-* I created a AMI `base_image_new_api_server - ami-3cb0255a` which contains all the above mentioned contains
+* I created a AMI `base_image_new_api_server - ami-3cb0255a` which contains all the above mentioned configurations. 
 * It is available in my account under `My AMIs`
+* To use this please follow step `launch the EC2 instance`
+* Map its IP with subdomain
+* Access it
+
 
 
 
