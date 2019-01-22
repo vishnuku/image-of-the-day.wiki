@@ -16,32 +16,29 @@
 1. Activate virtualenv using `source activate pytorch_p36`
 1. git clone -b test git@github.com:xkrieg/emosta_api.git
 
-## Install system related packages
-1. sudo apt-get install redis-server
-1. sudo apt-get install supervisor
-   1. sudo cp conf/emosta.conf /etc/supervisor/conf.d/
-   1. sudo supervisorctl reread
-   1. sudo supervisorctl reload
-1. sudo apt-get install nginx
-
 ## Install libraries
 1. Install dlib using following steps:
-	a. git clone https://github.com/davisking/dlib.git
-	b. cd dlib
-	c. mkdir build; cd build; cmake .. -DDLIB_USE_CUDA=0 -DUSE_AVX_INSTRUCTIONS=1; cmake --build .
-	d. cd ..
-	e. python3 setup.py install --yes USE_AVX_INSTRUCTIONS --no DLIB_USE_CUDA
+   * git clone https://github.com/davisking/dlib.git
+   * cd dlib
+   * mkdir build; cd build; cmake .. -DDLIB_USE_CUDA=0 -DUSE_AVX_INSTRUCTIONS=1; cmake --build .
+   * cd ..
+   * python3 setup.py install --yes USE_AVX_INSTRUCTIONS --no DLIB_USE_CUDA
 1. pip install face-recognition
-1. cd emosta_api/
+1. cd /opt/apps/emosta_api/
 1. pip install -r requirements.txt 
-1. sudo cp conf/api.emosta.com /etc/nginx/sites-enabled/
-1. copy SSL files to /etc/nginx/ssl/
-1. After this supervisor should have two process running:
-	a. celeryd-emosta
-	b. emosta
+
+## Install system related packages
+1. cd /opt/apps/emosta_api/
+1. sudo apt-get install redis-server
+1. sudo apt-get install supervisor
+   * sudo cp conf/emosta.conf /etc/supervisor/conf.d/
+   * sudo supervisorctl reread
+   * sudo supervisorctl reload
+1. sudo apt-get install nginx
+   * sudo cp conf/api.emosta.com /etc/nginx/sites-enabled/
+   * copy SSL files to /etc/nginx/ssl/
 1. Map IP with subdomain
 1. Access newely created subdomain.
-
 
 
 
