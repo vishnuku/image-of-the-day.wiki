@@ -1,6 +1,6 @@
 # Installation Document
 
-### launch the EC2 instance
+## launch the EC2 instance
 1. Launch instance using Deep Learning AMI  (Ubuntu 16.04.3 LTS)
 2. Choose an Instance Type depends upon requirement
 3. Configure Instance Details, choose Network, and then choose the entry for your default VPC
@@ -8,11 +8,10 @@
 5. Configure Security Group
 6. Review and Launch
 
-
-#Install required dependencies
-1. SSH to new created server
-2. Create directory /opt/apps/
-3. Change ownership of apps to ubuntu
+## Install required dependencies
+* SSH to new created server
+* Create directory /opt/apps/
+* Change ownership of apps to ubuntu
 	`sudo chown ubuntu:ubuntu apps/`
 4. Activate virtualenv using `source activate pytorch_p36`
 5. sudo apt-get install redis-server
