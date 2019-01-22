@@ -2,11 +2,11 @@
 
 ## launch the EC2 instance
 1. Launch instance using Deep Learning AMI  (Ubuntu 16.04.3 LTS)
-2. Choose an Instance Type depends upon requirement
-3. Configure Instance Details, choose Network, and then choose the entry for your default VPC
-4. Check EBS Storage.
-5. Configure Security Group
-6. Review and Launch
+1. Choose an Instance Type depends upon requirement
+1. Configure Instance Details, choose Network, and then choose the entry for your default VPC
+1. Check EBS Storage.
+1. Configure Security Group
+1. Review and Launch
 
 ## Install required dependencies
 * SSH to new created server
